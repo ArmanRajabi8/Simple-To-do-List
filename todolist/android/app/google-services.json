@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "351499567083",
+    "project_id": "to-do-list-ceaf8",
+    "storage_bucket": "to-do-list-ceaf8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351499567083:android:8bc15f74abc9177a78e3ae",
+        "android_client_info": {
+          "package_name": "com.example.todolist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "351499567083-fa7j1bkcupuhtuugeds65iv65i4hj4lb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyagpOzxJDDgTYpQgusEr59FW5ydJfLkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "351499567083-fa7j1bkcupuhtuugeds65iv65i4hj4lb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "351499567083-610eb5enera77ns60gqgkb20m109dat1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.todolist"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
