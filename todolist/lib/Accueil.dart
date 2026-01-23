@@ -36,7 +36,7 @@ class _MyHomePageState extends State<MyHomePage> {
     try {
       await _tasksRef.limit(1).get(const GetOptions(source: Source.server)).timeout(const Duration(seconds: 8));
       if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Firestore OK')));
+     // ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Firestore OK')));
     } catch (e) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Firestore FAIL: $e')));
